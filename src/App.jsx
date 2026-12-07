@@ -154,7 +154,7 @@ export default function App() {
   }, [isGameOver]);
 
   return (
-    <div style={{ width: '100vw', height: '100vh', position: 'relative', overflow: 'hidden' }}>
+    <div style={{ width: '100vw', height: '100dvh', minHeight: '100%', position: 'relative', overflow: 'hidden', touchAction: 'none' }}>
       
       {isGameOver && (
         <div style={{ position: 'absolute', top: 0, left: 0, zIndex: 99999, pointerEvents: 'none' }}>

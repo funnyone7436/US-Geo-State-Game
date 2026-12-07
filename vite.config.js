@@ -5,4 +5,8 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   base: '/US-Geo-State-Game/',
   plugins: [react()],
+  server: {
+    host: true,
+    port: 42703,
+  },
 })

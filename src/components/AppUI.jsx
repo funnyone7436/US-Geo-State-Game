@@ -42,24 +42,12 @@ export default function AppUI({
 
   return (
     <>
-      <div style={{
-        position: 'absolute',
-        top: 10,
-        left: 10,
-        backgroundColor: 'rgba(0,0,0,0.8)', 
-        color: 'white',
-        padding: '12px 18px',
-        borderRadius: '12px',
-        fontSize: '14px', 
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '6px',
-        border: !isGameActive && time > 0 ? '2px solid #ffd700' : '1px solid rgba(255,255,255,0.2)',
-        zIndex: 9999,
-        minWidth: '160px',
-        backdropFilter: 'blur(4px)',
-        pointerEvents: 'auto'
-      }}>
+      <div
+        className="usgeo-panel"
+        style={{
+          border: !isGameActive && time > 0 ? '2px solid #ffd700' : '1px solid rgba(255,255,255,0.2)',
+        }}
+      >
         
         {/* PLAY STYLE TOGGLE BUTTON */}
         <button 
@@ -252,21 +240,7 @@ export default function AppUI({
       </div>
 
       {/* Instructions */}
-      <div style={{
-          position: 'absolute',
-          bottom: 20,
-          left: '50%',
-          transform: 'translateX(-50%)',
-          backgroundColor: 'rgba(0,0,0,0.6)',
-          color: 'white',
-          padding: '10px 20px',
-          borderRadius: '12px',
-          fontSize: '18px',
-          fontWeight: 'bold',
-          zIndex: 1000,
-          textAlign: 'center',
-          pointerEvents: 'none'
-      }}>
+      <div className="usgeo-prompt">
           <div>
             {feedbackText && feedbackText.includes('EXPLORER')
               ? "Congratulations! 🎉"
